@@ -1,0 +1,164 @@
+* {
+    margin: 0;
+    font-family: arial;
+    border: border-box;
+}
+
+
+.navbar {
+    background-color: #0f1111;
+    color: rgb(252, 249, 249);
+    display: flex;
+    align-items: center;
+
+}
+
+.left {
+    display: flex;
+    align-items: center;
+}
+
+.nav-address {
+    display: flex;
+}
+
+.add-icon {
+    display: flex;
+}
+
+.logoimg {
+    height: 50px;
+    object-fit: cover;
+    object-position: center;
+}
+
+.nav-logo {
+    height: 50px;
+    width: 100px;
+}
+
+.border {
+    border: 2px solid transparent;
+}
+
+.border:hover {
+    border: 1.5px solid white;
+}
+
+.navbar {
+    display: flex;
+    padding: 2px 10px;
+}
+
+
+.mintu {
+    display: flex;
+    justify-content: space-between;
+}
+
+.end {
+    display: flex;
+    align-items: center;
+    background-color: white;
+}
+
+input {
+    padding: 10px 310px;
+    border-radius: 10px;
+    border: unset;
+    background-color: unset;
+}
+
+select {
+    padding: 8px;
+    border-radius: 5px;
+    border: unset;
+    background-color: unset;
+}
+
+.mid {
+    padding: 0px 18px;
+}
+
+span {
+    font-size: 0.7rem;
+}
+
+.nav-second {
+    font-size: 0.85rem;
+}
+
+.search-icon:hover {
+    border: 2px solid orange;
+}
+
+.last {
+    display: flex;
+    gap: 20px;
+    padding:0px 10px;
+}
+
+.fa-magnifying-glass {
+    color: black;
+    padding: 11px;
+    background-color: orange;
+}
+.logo{
+    padding: 11px 0px 0px 0px;
+}
+
+.nav-lang{
+    margin: 20px;
+}
+.panel{
+    height: 40px;
+    background-color: #222f3d;
+    display: flex;
+    color: white;
+    align-items: center;
+    justify-content: space-evenly;
+}
+.panel-ops p{
+display: inline;
+margin-left: 10px;
+}
+.panel-ops{
+font-size: 0.85rem;
+}
+.panel-deals{
+    font-size: 0.9rem;
+    font-weight: 700;
+}
+
+.shop-section{
+    display: flex;
+    justify-content: space-evenly;
+    
+    
+    
+}
+.box{
+height:400px;
+width: 23%;
+background-color: white;
+border-radius: 5px;
+
+
+}
+.box-image{
+    align-items: center;
+    height: 300px;
+    width: 300px;
+    margin-left: 25px;
+    margin-top: 10px;
+    border-radius: 20px;
+}
+.box-content{
+    margin-left: 10px;
+}
+
+.hero-sec{
+    background-size: cover;
+    height: 389px;
+    width: 200px;
+}
